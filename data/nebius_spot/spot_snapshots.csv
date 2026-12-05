@@ -1146,3 +1146,16 @@ captured_at,gpu,region,price_usd,effective_time,platform,sku_id
 2026-12-05T08:59:57.527280Z,RTX PRO 6000,eu-south1,0.79,2026-12-05T08:06:00Z,gpu-rtx6000-a,sku-e00g61h0323jih8tkg5jv
 2026-12-05T08:59:57.527280Z,RTX PRO 6000,uk-south2,0.79,2026-12-05T02:26:00Z,gpu-rtx6000-a,sku-e00lxawt0lavf9i0dutiz
 2026-12-05T08:59:57.527280Z,RTX PRO 6000,us-central1,0.79,2026-12-05T06:26:00Z,gpu-rtx6000,sku-e00otwkvc6gea6nmvvsda
+2026-12-05T21:12:36.239661Z,B200,me-west1,1.8,2026-12-05T20:41:00Z,gpu-b200-sxm-a,sku-e00k58wq19wjszct65fwm
+2026-12-05T21:12:36.239661Z,B200,us-central1,1.1,2026-12-05T20:11:00Z,gpu-b200-sxm,sku-e00fjjc4gwdx48pck9b46
+2026-12-05T21:12:36.239661Z,B300,eu-west2,13.2,2026-12-05T21:01:00Z,gpu-b300-sxm,sku-e00vd4x28cozliwb6g4vh
+2026-12-05T21:12:36.239661Z,B300,uk-south1,1,2026-12-04T07:56:00Z,gpu-b300-sxm,sku-e00fmto201j24eyp0841g
+2026-12-05T21:12:36.239661Z,B300,us-north1,2.3,2026-12-05T20:36:00Z,gpu-b300-sxm,sku-e00hfg6dlxtt9ji6fqo9u
+2026-12-05T21:12:36.239661Z,H100,eu-north1,0.79,2026-12-05T20:56:00Z,gpu-h100-sxm,sku-e00ljkedv5qtbwhikuoct
+2026-12-05T21:12:36.239661Z,H200,eu-north1,0.8,2026-12-05T21:11:00Z,gpu-h200-sxm,sku-e00agrh84hf7fwlrgsfsv
+2026-12-05T21:12:36.239661Z,H200,eu-north2,0.79,2026-12-05T20:21:00Z,gpu-h200-sxm,sku-e00l6fc62duwaorcm7u4l
+2026-12-05T21:12:36.239661Z,H200,eu-west1,1.47,2026-12-05T18:31:00Z,gpu-h200-sxm,sku-e00dh1moiqg9mc5ix6wj2
+2026-12-05T21:12:36.239661Z,H200,us-central1,1.3,2026-12-05T21:11:00Z,gpu-h200-sxm,sku-e00em8l461xmyihec7sr8
+2026-12-05T21:12:36.239661Z,RTX PRO 6000,eu-south1,1.1,2026-12-05T20:56:00Z,gpu-rtx6000-a,sku-e00g61h0323jih8tkg5jv
+2026-12-05T21:12:36.239661Z,RTX PRO 6000,uk-south2,0.79,2026-12-05T02:26:00Z,gpu-rtx6000-a,sku-e00lxawt0lavf9i0dutiz
+2026-12-05T21:12:36.239661Z,RTX PRO 6000,us-central1,1.79,2026-12-05T19:21:00Z,gpu-rtx6000,sku-e00otwkvc6gea6nmvvsda
