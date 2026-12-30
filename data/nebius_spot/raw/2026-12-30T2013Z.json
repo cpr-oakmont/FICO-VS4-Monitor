@@ -1,0 +1,9083 @@
+{
+ "snapshotTime": "2026-12-30T20:09:09.102933Z",
+ "current": [
+  {
+   "skuId": "sku-e00agrh84hf7fwlrgsfsv",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "eu-north1",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "price": {
+    "value": "2.999",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-29T17:41:00Z"
+  },
+  {
+   "skuId": "sku-e00ljkedv5qtbwhikuoct",
+   "productTitle": "Preemptible NVIDIA\u00ae H100 NVLink",
+   "region": "eu-north1",
+   "computeInstance": {
+    "platform": "gpu-h100-sxm"
+   },
+   "price": {
+    "value": "2.5",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T20:01:00Z"
+  },
+  {
+   "skuId": "sku-e00l6fc62duwaorcm7u4l",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "eu-north2",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "price": {
+    "value": "2.442",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T16:11:00Z"
+  },
+  {
+   "skuId": "sku-e00g61h0323jih8tkg5jv",
+   "productTitle": "Preemptible NVIDIA\u00ae RTX PRO 6000",
+   "region": "eu-south1",
+   "computeInstance": {
+    "platform": "gpu-rtx6000-a"
+   },
+   "price": {
+    "value": "1.416",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T20:01:00Z"
+  },
+  {
+   "skuId": "sku-e00dh1moiqg9mc5ix6wj2",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "eu-west1",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "price": {
+    "value": "3.36",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T20:06:00Z"
+  },
+  {
+   "skuId": "sku-e00vd4x28cozliwb6g4vh",
+   "productTitle": "Preemptible NVIDIA\u00ae B300 NVLink",
+   "region": "eu-west2",
+   "computeInstance": {
+    "platform": "gpu-b300-sxm"
+   },
+   "price": {
+    "value": "8.988",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T19:56:00Z"
+  },
+  {
+   "skuId": "sku-e00k58wq19wjszct65fwm",
+   "productTitle": "Preemptible NVIDIA\u00ae B200 NVLink",
+   "region": "me-west1",
+   "computeInstance": {
+    "platform": "gpu-b200-sxm-a"
+   },
+   "price": {
+    "value": "4.999",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T19:06:00Z"
+  },
+  {
+   "skuId": "sku-e00fmto201j24eyp0841g",
+   "productTitle": "Preemptible NVIDIA\u00ae B300 NVLink",
+   "region": "uk-south1",
+   "computeInstance": {
+    "platform": "gpu-b300-sxm"
+   },
+   "price": {
+    "value": "6.454",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T20:06:00Z"
+  },
+  {
+   "skuId": "sku-e00lxawt0lavf9i0dutiz",
+   "productTitle": "Preemptible NVIDIA\u00ae RTX PRO 6000",
+   "region": "uk-south2",
+   "computeInstance": {
+    "platform": "gpu-rtx6000-a"
+   },
+   "price": {
+    "value": "0.971",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T20:11:00Z"
+  },
+  {
+   "skuId": "sku-e00em8l461xmyihec7sr8",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "us-central1",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "price": {
+    "value": "2.999",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T08:01:00Z"
+  },
+  {
+   "skuId": "sku-e00fjjc4gwdx48pck9b46",
+   "productTitle": "Preemptible NVIDIA\u00ae B200 NVLink",
+   "region": "us-central1",
+   "computeInstance": {
+    "platform": "gpu-b200-sxm"
+   },
+   "price": {
+    "value": "5.185",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T15:51:00Z"
+  },
+  {
+   "skuId": "sku-e00otwkvc6gea6nmvvsda",
+   "productTitle": "Preemptible NVIDIA\u00ae RTX PRO 6000",
+   "region": "us-central1",
+   "computeInstance": {
+    "platform": "gpu-rtx6000"
+   },
+   "price": {
+    "value": "2.497",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T19:51:00Z"
+  },
+  {
+   "skuId": "sku-e00hfg6dlxtt9ji6fqo9u",
+   "productTitle": "Preemptible NVIDIA\u00ae B300 NVLink",
+   "region": "us-north1",
+   "computeInstance": {
+    "platform": "gpu-b300-sxm"
+   },
+   "price": {
+    "value": "6.394",
+    "currency": "usd",
+    "unitTitle": "GPU hour"
+   },
+   "effectiveTime": "2026-12-30T19:51:00Z"
+  }
+ ],
+ "series": [
+  {
+   "skuId": "sku-e00agrh84hf7fwlrgsfsv",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "eu-north1",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "2.68"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "2.869"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "2.964"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "2.969"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "2.936"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "2.859"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "2.822"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "2.822"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "2.737"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "2.703"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "2.671"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "2.606"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "2.498"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "2.41"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "2.368"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "2.283"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "2.244"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "2.206"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "2.244"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "2.25"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "2.213"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "2.124"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "2.217"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "2.413"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "2.38"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "2.275"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "2.21"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "2.209"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "2.3"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "2.532"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "2.55"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "2.55"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "2.55"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "2.55"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "2.804"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "2.861"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "2.962"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "2.99"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "2.99"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "3.499"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "3.5"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "4"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "4"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "4"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "4"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "4"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "4"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "4"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "4.035"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "3.973"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "3.973"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "3.973"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "3.939"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "3.876"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "3.681"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "3.568"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "3.475"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "3.392"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "3.237"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "3.098"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "3.045"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "3.007"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "2.969"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "2.966"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "2.914"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "2.881"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "2.834"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "2.978"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "2.978"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "2.978"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "2.966"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "2.998"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "2.966"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "2.996"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "2.999"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00ljkedv5qtbwhikuoct",
+   "productTitle": "Preemptible NVIDIA\u00ae H100 NVLink",
+   "region": "eu-north1",
+   "computeInstance": {
+    "platform": "gpu-h100-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "2.2"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "2.375"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "2.462"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "2.49"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "2.49"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "2.99"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "2.99"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "2.927"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "2.896"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "2.865"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "2.835"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "2.805"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "2.772"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "2.742"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "2.646"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "2.541"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "2.482"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "2.309"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "2.177"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "2.135"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "2.09"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "2.016"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "2.016"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "1.983"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "1.95"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "1.911"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "1.839"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "1.809"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "1.809"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "1.809"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "1.809"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "1.809"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "1.809"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "1.897"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "1.814"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "1.729"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "1.686"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "1.609"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "1.527"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "1.487"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "1.41"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "1.368"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "1.287"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "1.211"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "1.139"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "1.069"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "1.038"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "1.008"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "0.944"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "0.914"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "0.854"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "0.824"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "0.82"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "0.82"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "0.82"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "0.82"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "0.927"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "0.927"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "0.995"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "0.995"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "1"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "0.97"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "0.97"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "0.97"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "0.97"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "1.01"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "0.98"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "1"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "1"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "1"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "1.01"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "1.01"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "1.26"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "1.26"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "1.26"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "1.26"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "1.26"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "1.351"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "1.385"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "1.385"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "1.39"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "1.39"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "1.39"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "1.33"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "1.33"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "1.33"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "1.33"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "1.363"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "1.363"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "1.363"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "1.333"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "1.303"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "1.333"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "1.45"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "1.5"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "1.5"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "1.5"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "1.5"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "1.688"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "1.736"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "1.75"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "1.858"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "1.908"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "1.908"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "2.085"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "2.116"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "2.147"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "2.12"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "2.089"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "2.057"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "2.027"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "2.078"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "2.108"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "2.108"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "2.138"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "2.119"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "2.196"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "2.232"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "2.201"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "2.201"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "2.17"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "2.17"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "2.17"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "2.17"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "2.17"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "2.17"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "2.14"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "2.106"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "2.106"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "2.076"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "2.046"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "2.076"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "2.119"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "2.15"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "2.305"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "2.424"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "2.499"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "2.5"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00l6fc62duwaorcm7u4l",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "eu-north2",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "2.328"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "2.281"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "2.156"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "2.156"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "2.066"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "2.018"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "1.856"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "1.822"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "1.822"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "1.822"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "1.932"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "1.902"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "2.39"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "2.383"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "2.721"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "2.683"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "2.965"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "2.878"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "2.839"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "2.786"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "2.869"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "2.815"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "2.998"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "3.03"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "2.974"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "2.901"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "2.847"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "2.809"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "2.767"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "2.662"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "2.442"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "2.218"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "2.109"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "2.054"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "2.019"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "1.975"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "1.94"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "1.995"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "2.252"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "2.665"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "2.989"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "3.019"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "3.319"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "3.319"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "3.281"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "3.243"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "3.213"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "3.17"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "3.17"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "3.111"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "3.003"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "2.966"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "2.907"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "2.841"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "2.776"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "2.609"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "2.355"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "2.257"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "2.054"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "2.005"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "1.934"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "1.864"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "1.8"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "1.714"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "1.678"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "1.597"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "1.597"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "1.919"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "1.883"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "2.319"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "2.289"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "2.452"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "2.498"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "2.5"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "2.459"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "2.271"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "2.202"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "2.11"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "2.061"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "2.007"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "1.885"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "1.836"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "1.795"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "1.758"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "1.713"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "1.683"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "1.639"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "1.786"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "2.099"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "2.157"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "2.187"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "2.131"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "1.971"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "1.971"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "1.901"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "1.862"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "1.821"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "1.764"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "1.704"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "1.589"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "1.535"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "1.446"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "1.369"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "1.298"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "1.261"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "1.189"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "1.153"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "1.118"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "1.088"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "1.088"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "1.137"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "1.305"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "1.335"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "1.437"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "1.467"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "2"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "2.125"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "2.155"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "2.637"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "2.667"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "2.697"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "2.727"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "2.695"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "2.662"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "2.602"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "2.541"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "2.451"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "2.382"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "2.318"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "2.199"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "2.107"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "2.075"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "2.075"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "2.14"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "2.087"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "2.043"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "2.051"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "2.001"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "1.971"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "1.937"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "1.979"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "2.238"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "2.342"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "2.293"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "2.238"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "2.195"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "2.151"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "2.086"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "2.028"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "1.969"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "1.906"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "1.849"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "1.787"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "1.679"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "1.563"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "1.465"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "1.377"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "1.29"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "1.254"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "1.357"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "2.198"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "2.369"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "2.406"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "2.442"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "2.442"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "2.442"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "2.442"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "2.442"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00g61h0323jih8tkg5jv",
+   "productTitle": "Preemptible NVIDIA\u00ae RTX PRO 6000",
+   "region": "eu-south1",
+   "computeInstance": {
+    "platform": "gpu-rtx6000-a"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "1.575"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "1.538"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "1.508"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "1.465"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "1.47"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "1.399"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "1.38"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "1.38"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "1.348"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "1.38"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "1.615"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "1.654"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "1.623"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "1.736"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "1.796"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "2.248"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "2.248"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "2.172"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "2.138"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "2.104"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "2.069"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "2.069"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "2.036"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "2.002"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "2.002"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "1.912"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "1.87"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "1.824"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "1.779"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "1.757"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "1.669"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "1.624"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "1.578"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "1.538"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "1.659"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "1.614"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "1.513"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "1.463"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "1.359"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "1.321"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "1.287"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "1.249"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "1.382"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "1.34"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "1.298"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "1.268"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "1.2"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "1.162"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "1.126"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "1.095"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "1.029"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "0.995"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "0.959"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "0.895"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "0.864"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "0.803"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "1.29"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "1.226"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "1.188"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "1.144"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "1.073"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "1.038"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "1.003"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "0.973"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "0.906"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "0.873"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "0.841"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "0.81"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "1.257"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "1.221"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "1.186"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "1.119"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "1.087"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "1.057"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "0.991"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "0.956"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "0.925"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "0.864"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "0.864"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "0.803"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "0.803"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "0.826"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "0.831"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "0.94"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "1.209"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "1.179"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "1.147"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "1.263"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "1.335"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "1.273"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "1.241"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "1.173"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "1.139"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "1.289"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "1.258"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "1.312"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "1.282"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "1.314"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "1.323"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "1.363"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "1.541"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "1.655"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "1.621"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "1.589"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "1.559"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "1.591"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "1.56"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "1.65"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "1.75"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "1.68"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "1.65"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "1.62"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "1.65"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "1.65"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "1.611"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "1.57"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "1.647"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "1.613"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "1.65"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "1.75"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "1.76"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "1.693"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "1.66"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "1.62"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "1.717"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "1.774"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "1.74"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "1.757"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "1.76"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "1.707"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "1.671"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "1.621"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "1.57"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "1.529"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "1.455"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "1.384"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "1.321"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "1.515"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "1.482"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "1.666"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "1.666"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "1.589"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "1.558"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "1.525"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "1.494"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "1.46"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "1.416"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00dh1moiqg9mc5ix6wj2",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "eu-west1",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "2.793"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "2.874"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "2.841"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "2.841"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "2.795"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "2.724"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "2.69"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "2.654"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "2.654"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "2.654"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "2.782"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "2.92"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "3.92"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "4.42"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "4.353"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "4.285"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "4.785"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "4.731"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "4.558"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "4.517"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "4.467"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "4.428"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "4.395"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "4.34"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "4.217"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "4.185"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "4.084"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "3.905"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "3.86"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "3.749"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "3.59"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "3.325"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "3.277"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "3.165"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "3.077"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "3.046"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "3.008"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "2.908"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "2.831"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "2.8"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "2.752"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "2.717"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "2.717"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "2.888"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "2.931"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "2.835"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "2.748"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "2.691"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "2.691"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "2.726"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "2.635"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "2.563"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "2.527"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "2.447"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "2.333"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "2.28"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "2.244"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "2.524"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "2.556"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "2.556"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "2.694"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "2.659"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "2.547"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "2.803"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "2.986"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "2.964"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "2.953"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "2.885"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "2.972"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "2.952"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "2.953"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "2.877"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "2.934"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "2.972"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "2.905"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "2.957"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "2.911"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "2.946"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "2.915"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "2.884"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "2.769"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "2.662"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "2.758"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "2.983"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "2.939"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "2.871"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "2.84"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "2.933"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "2.996"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "2.954"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "2.967"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "2.966"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "2.94"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "2.993"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "2.952"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "2.908"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "2.755"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "2.642"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "2.568"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "2.456"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "2.361"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "2.593"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "2.826"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "2.942"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "2.986"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "2.843"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "2.801"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "2.915"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "2.969"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "2.885"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "2.766"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "2.725"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "2.662"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "2.86"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "2.941"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "2.964"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "2.994"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "3.279"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "3.36"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00k58wq19wjszct65fwm",
+   "productTitle": "Preemptible NVIDIA\u00ae B200 NVLink",
+   "region": "me-west1",
+   "computeInstance": {
+    "platform": "gpu-b200-sxm-a"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "6.034"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "6.064"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "6.502"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "6.502"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "6.242"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "6.205"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "6.705"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "7.08"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "6.992"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "7.022"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "7.022"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "7.281"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "7.341"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "7.401"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "7.316"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "7.316"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "7.278"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "7.219"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "7.249"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "7.279"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "7.309"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "7.339"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "7.146"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "7.046"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "6.893"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "6.844"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "6.751"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "7.141"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "7.387"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "7.308"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "7.065"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "6.91"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "6.859"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "6.817"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "6.765"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "6.705"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "6.649"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "6.614"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "6.579"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "6.521"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "7.021"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "7.598"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "8.079"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "7.979"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "8.145"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "8.123"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "8.085"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "8.285"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "8.315"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "8.271"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "8.151"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "8.004"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "7.95"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "7.771"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "7.771"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "7.728"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "7.758"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "7.723"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "7.688"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "7.462"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "7.413"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "7.368"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "6.988"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "6.901"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "6.871"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "6.725"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "6.617"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "6.647"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "6.612"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "6.572"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "6.537"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "6.497"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "6.527"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "6.557"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "6.587"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "6.547"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "6.607"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "6.564"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "6.555"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "6.555"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "6.585"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "6.492"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "6.522"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "6.498"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "6.498"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "6.425"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "6.343"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "6.311"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "6.273"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "6.303"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "6.253"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "6.14"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "6"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "6"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "5.932"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "5.897"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "5.927"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "5.927"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "5.91"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "5.97"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "6"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "5.935"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "5.759"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "5.356"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "5.129"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "5.067"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "5.067"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "5.01"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "4.98"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "5.029"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "5.106"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "5.167"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "5.335"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "5.301"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "5.27"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "5.194"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "5.224"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "5.393"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "5.302"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "5.378"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "5.258"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "5.209"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "4.997"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "4.838"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "4.798"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "4.737"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "4.978"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "4.95"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "4.965"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "4.999"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "4.999"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00fmto201j24eyp0841g",
+   "productTitle": "Preemptible NVIDIA\u00ae B300 NVLink",
+   "region": "uk-south1",
+   "computeInstance": {
+    "platform": "gpu-b300-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "15.39"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "15.89"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "16.39"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "16.39"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "16.36"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "16.36"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "16.36"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "16.36"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "16.36"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "16.36"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "16.325"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "16.325"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "16.24"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "16.198"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "16.164"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "16.03"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "15.98"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "15.872"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "15.769"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "15.695"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "15.388"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "15.184"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "14.959"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "14.798"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "14.689"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "14.542"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "14.511"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "14.311"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "14.183"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "14.058"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "13.857"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "13.579"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "13.493"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "13.161"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "13.006"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "12.753"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "12.753"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "12.834"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "12.894"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "13.394"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "14.394"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "14.894"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "14.924"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "14.888"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "14.856"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "14.782"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "14.691"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "14.454"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "14.259"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "14.151"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "14.02"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "14.02"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "13.989"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "13.86"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "13.782"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "13.687"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "13.608"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "13.409"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "13.295"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "13.191"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "12.899"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "12.748"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "12.748"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "12.465"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "12.362"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "12.315"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "12.238"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "12.206"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "12.175"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "12.175"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "12.175"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "12.175"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "12.175"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "12.175"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "12.675"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "12.675"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "12.675"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "12.705"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "12.735"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "12.795"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "12.855"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "12.885"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "12.945"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "12.975"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "13.005"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "13.035"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "13.065"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "13.595"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "14.095"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "14.625"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "14.655"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "15.155"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "15.685"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "15.745"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "15.775"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "15.805"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "16.335"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "16.365"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "16.395"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "16.455"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "16.485"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "16.545"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "16.575"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "17.075"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "17.135"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "17.195"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "17.695"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "17.755"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "17.785"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "17.815"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "17.845"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "18.375"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "18.435"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "18.965"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "19.624"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "19.654"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "19.684"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "19.714"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "19.774"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "19.804"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "19.834"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "19.955"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "18.955"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "18.455"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "17.455"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "16.955"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "16.455"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "15.455"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "13.955"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "13.455"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "12.455"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "11.955"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "11.467"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "10.656"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "10.225"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "9.549"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "9.341"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "8.669"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "8.515"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "8.383"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "8.675"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "8.572"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "8.485"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "8.453"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "8.342"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "8.196"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "8.088"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "8.009"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "7.917"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "7.657"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "7.533"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "7.308"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "7.125"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "6.798"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "6.631"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "6.365"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "6.279"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "6.243"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "6.277"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "6.399"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "6.496"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "6.467"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "6.361"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "6.36"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "6.454"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00em8l461xmyihec7sr8",
+   "productTitle": "Preemptible NVIDIA\u00ae H200 NVLink",
+   "region": "us-central1",
+   "computeInstance": {
+    "platform": "gpu-h200-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "3.723"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "3.608"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "3.608"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "3.508"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "3.471"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "3.408"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "3.24"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "3.209"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "3.159"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "3.127"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "3.168"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "3.122"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "3.089"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "3.036"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "2.966"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "2.998"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "2.967"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "2.964"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "2.927"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "3.427"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "3.394"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "3.388"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "3.465"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "3.555"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "3.555"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "3.481"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "3.481"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "3.541"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "3.541"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "3.477"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "3.431"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "3.4"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "3.345"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "3.345"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "3.345"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "3.256"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "3.209"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "3.113"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "3.065"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "3.007"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "2.976"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "2.946"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "2.996"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "2.968"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "2.968"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "2.937"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "2.998"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "2.924"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "2.924"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "2.884"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "2.853"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "2.913"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "2.874"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "2.874"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "2.874"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "2.976"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "2.969"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "2.952"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "2.969"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "2.905"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "2.948"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "2.987"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "2.968"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "2.969"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "2.967"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "2.966"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "2.969"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "2.948"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "2.919"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "2.968"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "2.999"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "2.999"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00fjjc4gwdx48pck9b46",
+   "productTitle": "Preemptible NVIDIA\u00ae B200 NVLink",
+   "region": "us-central1",
+   "computeInstance": {
+    "platform": "gpu-b200-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "5.459"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "5.459"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "5.496"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "5.496"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "5.461"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "5.404"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "5.404"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "5.365"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "5.365"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "5.421"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "5.452"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "5.499"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "5.533"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "5.602"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "5.811"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "5.88"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "5.83"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "5.786"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "5.748"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "5.687"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "5.636"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "5.6"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "5.56"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "5.476"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "5.446"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "5.363"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "5.328"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "5.292"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "5.24"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "5.24"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "5.24"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "5.185"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "5.185"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "5.185"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "5.185"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "5.185"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "5.185"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00hfg6dlxtt9ji6fqo9u",
+   "productTitle": "Preemptible NVIDIA\u00ae B300 NVLink",
+   "region": "us-north1",
+   "computeInstance": {
+    "platform": "gpu-b300-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "7.455"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "7.455"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "7.381"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "7.381"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "7.345"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "7.345"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "7.345"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "7.312"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "7.273"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "7.273"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "7.23"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "7.73"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "7.802"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "7.772"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "7.594"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "7.476"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "7.416"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "7.343"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "7.283"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "7.167"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "7.377"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "7.318"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "7.21"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "7.152"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "7.114"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "6.904"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "6.763"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "6.766"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "6.714"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "6.65"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "6.481"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "6.418"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "6.418"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "6.35"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "6.221"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "6.099"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "6.04"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "5.964"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "5.83"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "5.796"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "5.766"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "5.762"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "5.865"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "5.799"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "5.692"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "5.759"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "6.259"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "6.659"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "6.806"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "6.895"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "6.977"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "6.967"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "6.86"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "6.943"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "6.98"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "6.963"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "6.855"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "6.925"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "6.936"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "6.803"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "6.763"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "6.721"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "6.721"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "6.637"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "6.368"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "6.307"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "6.45"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "6.389"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "6.487"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "6.916"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "6.999"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "6.917"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "6.967"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "7.111"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "7.063"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "7.063"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "6.96"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "6.878"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "6.776"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "6.69"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "7.1"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "7.307"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "7.807"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "8.131"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "8.023"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "7.752"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "7.562"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "7.188"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "7.146"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "6.907"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "6.755"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "6.591"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "6.519"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "6.519"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "6.229"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "6.058"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "6.239"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "6.399"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "6.479"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "6.467"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "6.445"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "6.351"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "6.276"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "6.206"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "6.382"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "6.195"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "6.238"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "6.45"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "6.499"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "6.36"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "6.394"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "6.394"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00vd4x28cozliwb6g4vh",
+   "productTitle": "Preemptible NVIDIA\u00ae B300 NVLink",
+   "region": "eu-west2",
+   "computeInstance": {
+    "platform": "gpu-b300-sxm"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "9.49"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "9.52"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "9.58"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "9.872"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "9.902"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "9.962"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "10.242"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "10.296"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "10.326"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "10.356"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "10.416"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "10.381"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "10.381"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "10.28"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "10.208"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "9.712"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "9.712"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "9.482"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "8.95"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "8.681"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "8.173"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "7.97"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "7.792"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "7.684"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "7.557"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "7.417"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "7.145"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "7.057"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "7.534"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "7.9"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "7.93"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "7.99"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "8.02"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "8.279"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "8.551"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "8.684"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "8.744"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "8.774"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "8.804"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "8.834"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "8.864"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "8.924"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "8.954"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "8.954"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "8.867"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "8.954"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "8.984"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "9.014"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "9.074"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "9.134"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "9.194"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "9.254"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "9.359"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "9.419"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "9.479"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "9.509"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "9.569"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "9.629"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "9.689"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "9.719"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "9.779"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "10.271"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "10.301"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "10.331"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "10.361"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "10.421"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "10.451"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "10.481"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "10.541"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "10.571"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "10.631"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "10.691"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "10.751"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "10.781"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "10.841"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "10.901"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "10.961"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "10.991"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "11.021"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "11.081"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "11.141"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "11.171"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "11.261"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "11.291"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "11.381"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "11.411"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "11.441"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "11.471"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "11.531"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "11.561"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "11.591"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "11.534"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "11.446"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "11.275"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "11.106"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "11.004"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "10.743"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "10.147"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "9.828"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "9.61"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "9.483"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "9.325"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "9.137"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "9.013"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "9.076"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "9.234"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "9.201"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "9.122"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "9.09"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "9.016"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "8.856"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "8.712"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "8.663"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "8.553"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "8.224"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "7.961"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "7.426"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "7.213"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "7.055"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "6.836"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "6.577"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "6.526"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "6.812"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "6.762"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "6.866"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "6.935"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "6.904"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "6.904"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "7.434"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "7.549"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "7.549"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "7.639"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "7.646"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "7.646"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "7.646"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "7.646"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "7.873"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "8.403"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "8.463"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "8.432"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "8.402"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "8.402"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "8.402"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "8.402"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "8.402"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "8.307"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "8.277"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "8.307"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "8.307"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "8.657"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "9.157"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "9.127"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "9.127"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "9.094"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "9.061"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "8.988"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "8.988"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00lxawt0lavf9i0dutiz",
+   "productTitle": "Preemptible NVIDIA\u00ae RTX PRO 6000",
+   "region": "uk-south2",
+   "computeInstance": {
+    "platform": "gpu-rtx6000-a"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "1.21"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "1.258"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "1.758"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "2.29"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "2.256"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "2.224"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "2.189"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "2.157"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "2.127"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "2.062"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "2.032"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "2.532"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "2.442"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "2.359"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "2.318"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "2.268"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "2.23"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "2.149"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "2.041"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "1.978"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "1.886"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "1.837"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "1.749"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "1.7"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "1.669"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "1.587"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "1.548"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "1.475"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "1.439"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "1.369"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "1.305"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "1.308"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "1.269"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "1.23"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "1.167"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "1.132"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "1.101"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "1.036"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "1.004"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "0.94"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "0.91"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "0.88"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "1.121"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "1.091"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "1.158"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "1.259"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "1.198"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "1.167"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "1.098"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "1.057"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "0.984"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "0.953"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "0.892"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "0.862"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "0.801"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "0.853"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "0.823"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "0.87"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "0.84"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "0.834"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "0.834"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "0.888"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "0.888"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "0.828"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "0.798"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "0.799"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "0.799"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "0.799"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "0.799"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "0.799"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "0.799"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "0.79"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "0.885"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "0.928"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "0.963"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "1.049"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "1.449"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "1.633"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "1.633"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "1.597"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "1.56"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "2.03"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "1.999"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "1.965"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "1.912"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "1.876"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "1.932"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "1.868"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "1.817"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "1.777"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "1.666"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "1.603"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "1.572"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "1.621"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "1.7"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "1.763"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "1.76"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "1.715"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "1.63"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "1.582"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "1.546"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "1.698"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "1.667"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "1.709"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "1.563"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "1.47"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "1.424"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "1.383"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "1.339"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "1.245"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "1.198"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "1.108"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "1.025"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "0.984"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "0.913"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "0.85"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "1.06"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "1.1"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "1.068"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "1.111"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "1.151"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "1.221"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "1.16"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "1.129"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "1.096"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "1.033"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "1.001"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "0.971"
+    }
+   ]
+  },
+  {
+   "skuId": "sku-e00otwkvc6gea6nmvvsda",
+   "productTitle": "Preemptible NVIDIA\u00ae RTX PRO 6000",
+   "region": "us-central1",
+   "computeInstance": {
+    "platform": "gpu-rtx6000"
+   },
+   "currency": "usd",
+   "unitTitle": "GPU hour",
+   "points": [
+    {
+     "timestamp": "2026-12-23T22:00:00Z",
+     "value": "2.345"
+    },
+    {
+     "timestamp": "2026-12-23T23:00:00Z",
+     "value": "2.323"
+    },
+    {
+     "timestamp": "2026-12-24T00:00:00Z",
+     "value": "2.353"
+    },
+    {
+     "timestamp": "2026-12-24T01:00:00Z",
+     "value": "2.383"
+    },
+    {
+     "timestamp": "2026-12-24T02:00:00Z",
+     "value": "2.883"
+    },
+    {
+     "timestamp": "2026-12-24T03:00:00Z",
+     "value": "2.943"
+    },
+    {
+     "timestamp": "2026-12-24T04:00:00Z",
+     "value": "2.918"
+    },
+    {
+     "timestamp": "2026-12-24T05:00:00Z",
+     "value": "2.886"
+    },
+    {
+     "timestamp": "2026-12-24T06:00:00Z",
+     "value": "2.884"
+    },
+    {
+     "timestamp": "2026-12-24T07:00:00Z",
+     "value": "2.843"
+    },
+    {
+     "timestamp": "2026-12-24T08:00:00Z",
+     "value": "2.783"
+    },
+    {
+     "timestamp": "2026-12-24T09:00:00Z",
+     "value": "2.742"
+    },
+    {
+     "timestamp": "2026-12-24T10:00:00Z",
+     "value": "2.66"
+    },
+    {
+     "timestamp": "2026-12-24T11:00:00Z",
+     "value": "2.59"
+    },
+    {
+     "timestamp": "2026-12-24T12:00:00Z",
+     "value": "2.59"
+    },
+    {
+     "timestamp": "2026-12-24T13:00:00Z",
+     "value": "2.589"
+    },
+    {
+     "timestamp": "2026-12-24T14:00:00Z",
+     "value": "2.608"
+    },
+    {
+     "timestamp": "2026-12-24T15:00:00Z",
+     "value": "2.638"
+    },
+    {
+     "timestamp": "2026-12-24T16:00:00Z",
+     "value": "2.588"
+    },
+    {
+     "timestamp": "2026-12-24T17:00:00Z",
+     "value": "2.618"
+    },
+    {
+     "timestamp": "2026-12-24T18:00:00Z",
+     "value": "2.678"
+    },
+    {
+     "timestamp": "2026-12-24T19:00:00Z",
+     "value": "2.738"
+    },
+    {
+     "timestamp": "2026-12-24T20:00:00Z",
+     "value": "2.768"
+    },
+    {
+     "timestamp": "2026-12-24T21:00:00Z",
+     "value": "2.738"
+    },
+    {
+     "timestamp": "2026-12-24T22:00:00Z",
+     "value": "2.706"
+    },
+    {
+     "timestamp": "2026-12-24T23:00:00Z",
+     "value": "2.649"
+    },
+    {
+     "timestamp": "2026-12-25T00:00:00Z",
+     "value": "2.566"
+    },
+    {
+     "timestamp": "2026-12-25T01:00:00Z",
+     "value": "2.529"
+    },
+    {
+     "timestamp": "2026-12-25T02:00:00Z",
+     "value": "2.559"
+    },
+    {
+     "timestamp": "2026-12-25T03:00:00Z",
+     "value": "2.522"
+    },
+    {
+     "timestamp": "2026-12-25T04:00:00Z",
+     "value": "2.552"
+    },
+    {
+     "timestamp": "2026-12-25T05:00:00Z",
+     "value": "2.484"
+    },
+    {
+     "timestamp": "2026-12-25T06:00:00Z",
+     "value": "2.514"
+    },
+    {
+     "timestamp": "2026-12-25T07:00:00Z",
+     "value": "2.574"
+    },
+    {
+     "timestamp": "2026-12-25T08:00:00Z",
+     "value": "2.604"
+    },
+    {
+     "timestamp": "2026-12-25T09:00:00Z",
+     "value": "2.664"
+    },
+    {
+     "timestamp": "2026-12-25T10:00:00Z",
+     "value": "2.622"
+    },
+    {
+     "timestamp": "2026-12-25T11:00:00Z",
+     "value": "2.54"
+    },
+    {
+     "timestamp": "2026-12-25T12:00:00Z",
+     "value": "2.463"
+    },
+    {
+     "timestamp": "2026-12-25T13:00:00Z",
+     "value": "2.391"
+    },
+    {
+     "timestamp": "2026-12-25T14:00:00Z",
+     "value": "2.272"
+    },
+    {
+     "timestamp": "2026-12-25T15:00:00Z",
+     "value": "2.226"
+    },
+    {
+     "timestamp": "2026-12-25T16:00:00Z",
+     "value": "2.354"
+    },
+    {
+     "timestamp": "2026-12-25T17:00:00Z",
+     "value": "2.354"
+    },
+    {
+     "timestamp": "2026-12-25T18:00:00Z",
+     "value": "2.255"
+    },
+    {
+     "timestamp": "2026-12-25T19:00:00Z",
+     "value": "2.221"
+    },
+    {
+     "timestamp": "2026-12-25T20:00:00Z",
+     "value": "2.133"
+    },
+    {
+     "timestamp": "2026-12-25T21:00:00Z",
+     "value": "2.163"
+    },
+    {
+     "timestamp": "2026-12-25T22:00:00Z",
+     "value": "2.193"
+    },
+    {
+     "timestamp": "2026-12-25T23:00:00Z",
+     "value": "2.223"
+    },
+    {
+     "timestamp": "2026-12-26T00:00:00Z",
+     "value": "2.167"
+    },
+    {
+     "timestamp": "2026-12-26T01:00:00Z",
+     "value": "2.124"
+    },
+    {
+     "timestamp": "2026-12-26T02:00:00Z",
+     "value": "2.108"
+    },
+    {
+     "timestamp": "2026-12-26T03:00:00Z",
+     "value": "2.051"
+    },
+    {
+     "timestamp": "2026-12-26T04:00:00Z",
+     "value": "2.011"
+    },
+    {
+     "timestamp": "2026-12-26T05:00:00Z",
+     "value": "2.005"
+    },
+    {
+     "timestamp": "2026-12-26T06:00:00Z",
+     "value": "1.963"
+    },
+    {
+     "timestamp": "2026-12-26T07:00:00Z",
+     "value": "1.879"
+    },
+    {
+     "timestamp": "2026-12-26T08:00:00Z",
+     "value": "1.879"
+    },
+    {
+     "timestamp": "2026-12-26T09:00:00Z",
+     "value": "1.843"
+    },
+    {
+     "timestamp": "2026-12-26T10:00:00Z",
+     "value": "1.77"
+    },
+    {
+     "timestamp": "2026-12-26T11:00:00Z",
+     "value": "1.723"
+    },
+    {
+     "timestamp": "2026-12-26T12:00:00Z",
+     "value": "1.604"
+    },
+    {
+     "timestamp": "2026-12-26T13:00:00Z",
+     "value": "1.555"
+    },
+    {
+     "timestamp": "2026-12-26T14:00:00Z",
+     "value": "1.511"
+    },
+    {
+     "timestamp": "2026-12-26T15:00:00Z",
+     "value": "1.434"
+    },
+    {
+     "timestamp": "2026-12-26T16:00:00Z",
+     "value": "1.404"
+    },
+    {
+     "timestamp": "2026-12-26T17:00:00Z",
+     "value": "1.373"
+    },
+    {
+     "timestamp": "2026-12-26T18:00:00Z",
+     "value": "1.541"
+    },
+    {
+     "timestamp": "2026-12-26T19:00:00Z",
+     "value": "1.508"
+    },
+    {
+     "timestamp": "2026-12-26T20:00:00Z",
+     "value": "2.008"
+    },
+    {
+     "timestamp": "2026-12-26T21:00:00Z",
+     "value": "1.932"
+    },
+    {
+     "timestamp": "2026-12-26T22:00:00Z",
+     "value": "1.88"
+    },
+    {
+     "timestamp": "2026-12-26T23:00:00Z",
+     "value": "1.824"
+    },
+    {
+     "timestamp": "2026-12-27T00:00:00Z",
+     "value": "1.719"
+    },
+    {
+     "timestamp": "2026-12-27T01:00:00Z",
+     "value": "1.685"
+    },
+    {
+     "timestamp": "2026-12-27T02:00:00Z",
+     "value": "1.64"
+    },
+    {
+     "timestamp": "2026-12-27T03:00:00Z",
+     "value": "1.608"
+    },
+    {
+     "timestamp": "2026-12-27T04:00:00Z",
+     "value": "1.576"
+    },
+    {
+     "timestamp": "2026-12-27T05:00:00Z",
+     "value": "1.491"
+    },
+    {
+     "timestamp": "2026-12-27T06:00:00Z",
+     "value": "1.409"
+    },
+    {
+     "timestamp": "2026-12-27T07:00:00Z",
+     "value": "1.379"
+    },
+    {
+     "timestamp": "2026-12-27T08:00:00Z",
+     "value": "1.327"
+    },
+    {
+     "timestamp": "2026-12-27T09:00:00Z",
+     "value": "1.276"
+    },
+    {
+     "timestamp": "2026-12-27T10:00:00Z",
+     "value": "1.194"
+    },
+    {
+     "timestamp": "2026-12-27T11:00:00Z",
+     "value": "1.159"
+    },
+    {
+     "timestamp": "2026-12-27T12:00:00Z",
+     "value": "1.093"
+    },
+    {
+     "timestamp": "2026-12-27T13:00:00Z",
+     "value": "1.023"
+    },
+    {
+     "timestamp": "2026-12-27T14:00:00Z",
+     "value": "0.951"
+    },
+    {
+     "timestamp": "2026-12-27T15:00:00Z",
+     "value": "0.951"
+    },
+    {
+     "timestamp": "2026-12-27T16:00:00Z",
+     "value": "1.451"
+    },
+    {
+     "timestamp": "2026-12-27T17:00:00Z",
+     "value": "1.414"
+    },
+    {
+     "timestamp": "2026-12-27T18:00:00Z",
+     "value": "1.374"
+    },
+    {
+     "timestamp": "2026-12-27T19:00:00Z",
+     "value": "1.339"
+    },
+    {
+     "timestamp": "2026-12-27T20:00:00Z",
+     "value": "1.303"
+    },
+    {
+     "timestamp": "2026-12-27T21:00:00Z",
+     "value": "1.576"
+    },
+    {
+     "timestamp": "2026-12-27T22:00:00Z",
+     "value": "1.533"
+    },
+    {
+     "timestamp": "2026-12-27T23:00:00Z",
+     "value": "1.465"
+    },
+    {
+     "timestamp": "2026-12-28T00:00:00Z",
+     "value": "1.399"
+    },
+    {
+     "timestamp": "2026-12-28T01:00:00Z",
+     "value": "1.364"
+    },
+    {
+     "timestamp": "2026-12-28T02:00:00Z",
+     "value": "1.334"
+    },
+    {
+     "timestamp": "2026-12-28T03:00:00Z",
+     "value": "1.299"
+    },
+    {
+     "timestamp": "2026-12-28T04:00:00Z",
+     "value": "1.264"
+    },
+    {
+     "timestamp": "2026-12-28T05:00:00Z",
+     "value": "1.232"
+    },
+    {
+     "timestamp": "2026-12-28T06:00:00Z",
+     "value": "1.202"
+    },
+    {
+     "timestamp": "2026-12-28T07:00:00Z",
+     "value": "1.105"
+    },
+    {
+     "timestamp": "2026-12-28T08:00:00Z",
+     "value": "1.074"
+    },
+    {
+     "timestamp": "2026-12-28T09:00:00Z",
+     "value": "1.462"
+    },
+    {
+     "timestamp": "2026-12-28T10:00:00Z",
+     "value": "1.383"
+    },
+    {
+     "timestamp": "2026-12-28T11:00:00Z",
+     "value": "1.348"
+    },
+    {
+     "timestamp": "2026-12-28T12:00:00Z",
+     "value": "1.309"
+    },
+    {
+     "timestamp": "2026-12-28T13:00:00Z",
+     "value": "1.319"
+    },
+    {
+     "timestamp": "2026-12-28T14:00:00Z",
+     "value": "1.349"
+    },
+    {
+     "timestamp": "2026-12-28T15:00:00Z",
+     "value": "1.409"
+    },
+    {
+     "timestamp": "2026-12-28T16:00:00Z",
+     "value": "1.629"
+    },
+    {
+     "timestamp": "2026-12-28T17:00:00Z",
+     "value": "1.598"
+    },
+    {
+     "timestamp": "2026-12-28T18:00:00Z",
+     "value": "1.628"
+    },
+    {
+     "timestamp": "2026-12-28T19:00:00Z",
+     "value": "1.739"
+    },
+    {
+     "timestamp": "2026-12-28T20:00:00Z",
+     "value": "1.704"
+    },
+    {
+     "timestamp": "2026-12-28T21:00:00Z",
+     "value": "1.764"
+    },
+    {
+     "timestamp": "2026-12-28T22:00:00Z",
+     "value": "1.734"
+    },
+    {
+     "timestamp": "2026-12-28T23:00:00Z",
+     "value": "1.734"
+    },
+    {
+     "timestamp": "2026-12-29T00:00:00Z",
+     "value": "1.766"
+    },
+    {
+     "timestamp": "2026-12-29T01:00:00Z",
+     "value": "1.799"
+    },
+    {
+     "timestamp": "2026-12-29T02:00:00Z",
+     "value": "1.769"
+    },
+    {
+     "timestamp": "2026-12-29T03:00:00Z",
+     "value": "1.765"
+    },
+    {
+     "timestamp": "2026-12-29T04:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-29T05:00:00Z",
+     "value": "1.829"
+    },
+    {
+     "timestamp": "2026-12-29T06:00:00Z",
+     "value": "1.825"
+    },
+    {
+     "timestamp": "2026-12-29T07:00:00Z",
+     "value": "1.786"
+    },
+    {
+     "timestamp": "2026-12-29T08:00:00Z",
+     "value": "1.747"
+    },
+    {
+     "timestamp": "2026-12-29T09:00:00Z",
+     "value": "1.824"
+    },
+    {
+     "timestamp": "2026-12-29T10:00:00Z",
+     "value": "1.757"
+    },
+    {
+     "timestamp": "2026-12-29T11:00:00Z",
+     "value": "1.724"
+    },
+    {
+     "timestamp": "2026-12-29T12:00:00Z",
+     "value": "1.817"
+    },
+    {
+     "timestamp": "2026-12-29T13:00:00Z",
+     "value": "1.817"
+    },
+    {
+     "timestamp": "2026-12-29T14:00:00Z",
+     "value": "1.79"
+    },
+    {
+     "timestamp": "2026-12-29T15:00:00Z",
+     "value": "1.82"
+    },
+    {
+     "timestamp": "2026-12-29T16:00:00Z",
+     "value": "1.85"
+    },
+    {
+     "timestamp": "2026-12-29T17:00:00Z",
+     "value": "1.91"
+    },
+    {
+     "timestamp": "2026-12-29T18:00:00Z",
+     "value": "1.91"
+    },
+    {
+     "timestamp": "2026-12-29T19:00:00Z",
+     "value": "1.97"
+    },
+    {
+     "timestamp": "2026-12-29T20:00:00Z",
+     "value": "2"
+    },
+    {
+     "timestamp": "2026-12-29T21:00:00Z",
+     "value": "2.03"
+    },
+    {
+     "timestamp": "2026-12-29T22:00:00Z",
+     "value": "2.06"
+    },
+    {
+     "timestamp": "2026-12-29T23:00:00Z",
+     "value": "2.058"
+    },
+    {
+     "timestamp": "2026-12-30T00:00:00Z",
+     "value": "2.088"
+    },
+    {
+     "timestamp": "2026-12-30T01:00:00Z",
+     "value": "2.118"
+    },
+    {
+     "timestamp": "2026-12-30T02:00:00Z",
+     "value": "2.148"
+    },
+    {
+     "timestamp": "2026-12-30T03:00:00Z",
+     "value": "2.648"
+    },
+    {
+     "timestamp": "2026-12-30T04:00:00Z",
+     "value": "2.597"
+    },
+    {
+     "timestamp": "2026-12-30T05:00:00Z",
+     "value": "2.567"
+    },
+    {
+     "timestamp": "2026-12-30T06:00:00Z",
+     "value": "2.488"
+    },
+    {
+     "timestamp": "2026-12-30T07:00:00Z",
+     "value": "2.485"
+    },
+    {
+     "timestamp": "2026-12-30T08:00:00Z",
+     "value": "2.433"
+    },
+    {
+     "timestamp": "2026-12-30T09:00:00Z",
+     "value": "2.374"
+    },
+    {
+     "timestamp": "2026-12-30T10:00:00Z",
+     "value": "2.201"
+    },
+    {
+     "timestamp": "2026-12-30T11:00:00Z",
+     "value": "2.151"
+    },
+    {
+     "timestamp": "2026-12-30T12:00:00Z",
+     "value": "2.098"
+    },
+    {
+     "timestamp": "2026-12-30T13:00:00Z",
+     "value": "2.052"
+    },
+    {
+     "timestamp": "2026-12-30T14:00:00Z",
+     "value": "1.975"
+    },
+    {
+     "timestamp": "2026-12-30T15:00:00Z",
+     "value": "2.413"
+    },
+    {
+     "timestamp": "2026-12-30T16:00:00Z",
+     "value": "2.448"
+    },
+    {
+     "timestamp": "2026-12-30T17:00:00Z",
+     "value": "2.418"
+    },
+    {
+     "timestamp": "2026-12-30T18:00:00Z",
+     "value": "2.444"
+    },
+    {
+     "timestamp": "2026-12-30T19:00:00Z",
+     "value": "2.53"
+    },
+    {
+     "timestamp": "2026-12-30T20:00:00Z",
+     "value": "2.497"
+    },
+    {
+     "timestamp": "2026-12-30T21:00:00Z",
+     "value": "2.497"
+    }
+   ]
+  }
+ ],
+ "_lookback_days": 7,
+ "_captured_at": "2026-12-30T20:13:46+00:00"
+}
